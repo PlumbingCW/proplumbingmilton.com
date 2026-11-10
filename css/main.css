@@ -307,3 +307,12 @@ ol.steps li div{color:var(--gray)}
 .faq-h{margin:0 0 16px}
 .ico-big{width:26px;height:26px;fill:currentColor}
 .card.plain{background:#fff}
+
+/* neighborhood block (homepage) */
+.nbhds{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.nbhds a{background:#fff;padding:14px 14px;border-radius:10px;color:var(--navy-d);text-decoration:none;border:1px solid var(--cream-d);display:flex;flex-direction:column;gap:3px}
+.nbhds a b{font-weight:800;font-size:16px}
+.nbhds a span{font-size:13.5px;color:var(--ink-2,#44506a);line-height:1.35}
+.nbhds a:hover{background:var(--cream-d)}
+@media (max-width:768px){.nbhds{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.nbhds{grid-template-columns:1fr}}
