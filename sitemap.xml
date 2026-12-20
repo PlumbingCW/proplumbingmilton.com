@@ -1,56 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://proplumbingmilton.com/about/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/basement-waterproofing/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/75-gallon-water-heater-installation-cost-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/bleach-and-clogged-drains-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/boiler-repair-service-plans-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/cleaning-a-sewer-line-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/clogged-drains-vinegar-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/faucet-repair-cost-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/frozen-pipes-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://proplumbingmilton.com/basement-waterproofing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-2-a2ec3f9c55.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/75-gallon-water-heater-installation-cost-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/bleach-and-clogged-drains-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/boiler-repair-service-plans-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/boiler-x2-41512cd6ac.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/cleaning-a-sewer-line-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/hydro-2-d83cfc4b36.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/clogged-drains-vinegar-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/faucet-repair-cost-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/frozen-pipes-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/foam-insulation-x1-e8f40ae2a5.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingmilton.com/blog/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/kitchen-garbage-disposal-repair-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/leak-detection-with-helium-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/replace-toilet-wax-ring-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/sump-pump-installation-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/tankless-water-heater-pros-cons-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/types-of-plumbing-pipes-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/water-heater-element-replacement-cost-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/blog/waterproof-basement-cheapest-way-milton-ma/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/boiler-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/burst-pipe-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/commercial-plumbing/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://proplumbingmilton.com/blog/kitchen-garbage-disposal-repair-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/leak-detection-with-helium-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/replace-toilet-wax-ring-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/sump-pump-installation-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/tankless-water-heater-pros-cons-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/types-of-plumbing-pipes-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/water-heater-element-replacement-cost-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/blog/waterproof-basement-cheapest-way-milton-ma/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/boiler-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/boiler-2-83b0a5cbb1.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/boiler-x2-41512cd6ac.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/burst-pipe-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/burst-2-d5fbc269a1.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/repair-2-ffd3721147.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingmilton.com/contact/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/drain-cleaning/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/faucet-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/garbage-disposal-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/hydro-jetting/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://proplumbingmilton.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/shower-controls-x1-ea266c61e8.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/garbage-disposal-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingmilton.com/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/leak-detection/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/plumbing-installation/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://proplumbingmilton.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/meter-x2-1e1764de97.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/shower-1-47b3f40a05.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/basement-rough-in-x1-e12ab01fb9.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingmilton.com/privacy/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/repiping/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/braintree/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/brush-hill/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/canton/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/columbine-cliffs/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/east-milton/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/hillside-street/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://proplumbingmilton.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/repipe-2-e63b1a44aa.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/braintree/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-backup-two-b9-2f741f9329.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/brush-hill/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/canton/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/columbine-cliffs/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/east-milton/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/hillside-street/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-2-a2ec3f9c55.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingmilton.com/service-area/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/milton-hill/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/milton-village/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/quincy/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/service-area/randolph/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://proplumbingmilton.com/service-area/milton-hill/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/meter-x2-1e1764de97.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/milton-village/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-backup-two-b9-2f741f9329.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/quincy/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/service-area/randolph/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingmilton.com/services/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/sewer-inspection/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/sewer-line-cleaning/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/sewer-line-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/sump-pump/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/tankless-water-heater/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://proplumbingmilton.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/drain-cable-x1-542ba57410.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sewer-excavation-x1-3b1d87ba66.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/sump-pump/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-backup-two-b9-2f741f9329.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
   <url><loc>https://proplumbingmilton.com/terms/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/toilet-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/water-heater-installation/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/water-heater-repair/</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://proplumbingmilton.com/water-heater-replacement/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://proplumbingmilton.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/toilet-3-1918d1b23d.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/sediment-x1-ccaa116597.webp</image:loc></image:image></url>
+  <url><loc>https://proplumbingmilton.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image><image:image><image:loc>https://proplumbingmilton.com/assets/images/editorial/heater-heat-pump-1-d215631bbf.webp</image:loc></image:image></url>
 </urlset>
